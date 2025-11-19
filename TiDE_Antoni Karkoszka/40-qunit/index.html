@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <title>Aperture Science – Test Bench</title>
+    <link rel="stylesheet" href="ui/default.css" />
+    <link rel="stylesheet" href="ui/menu.css" />
+    <link
+      rel="stylesheet"
+      href="https://code.jquery.com/qunit/qunit-2.19.4.css"
+    />
+  </head>
+  <body>
+    <nav id="workspaceNav">
+      <a
+        href="#w1"
+        data-sohbtn="workspace"
+        data-sohgroup="workspace"
+        data-sohno="1"
+        >1</a
+      >
+      <a
+        href="#w2"
+        data-sohbtn="workspace"
+        data-sohgroup="workspace"
+        data-sohno="2"
+        >2</a
+      >
+      <a
+        href="#w3"
+        data-sohbtn="workspace"
+        data-sohgroup="workspace"
+        data-sohno="new"
+        >+</a
+      >
+    </nav>
+
+    <main id="content">
+      <section
+        data-sohcanv="workspace"
+        data-sohgroup="workspace"
+        data-sohno="1"
+      >
+        Sekcja #1
+      </section>
+      <section
+        data-sohcanv="workspace"
+        data-sohgroup="workspace"
+        data-sohno="2"
+      >
+        Sekcja #2
+      </section>
+    </main>
+
+    <!-- Skrypty -->
+    <script src="Workspaces/workspaces.js"></script>
+    <script src="cssSwitcher.js"></script>
+
+    <!-- QUnit -->
+    <div id="qunit"></div>
+    <div id="qunit-fixture"></div>
+    <script src="https://code.jquery.com/qunit/qunit-2.19.4.js"></script>
+    <script src="tests.js"></script>
+  </body>
+</html>
